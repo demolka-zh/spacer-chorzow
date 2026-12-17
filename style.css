@@ -43,7 +43,7 @@ dialog.zoom{width:96vw;max-height:96dvh}.zoom .top{padding:10px 20px}.zoomarea{h
 @media(max-width:740px){.houses.round{padding:0;width:36px}.houses span{display:none}.houseList{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:520px){.houseList{grid-template-columns:1fr}.current .location img{display:none}.current{gap:4px}.current .location strong{font-size:18px}.current .location small{font-size:11px}.current .location{padding:8px 9px}.current .tools{gap:4px}}
 .compare.aligned img{object-fit:contain;background:#151511}
-.compare.aligned{margin:auto;width:min(100%,114vh)}.compare.aligned.portrait{width:min(100%,45.625vh)}
+.compare.aligned{margin:auto;width:min(100%,114vh)}.compare.aligned.engraving{width:min(100%,81.3vh)}.compare.aligned.portrait{width:min(100%,45.625vh)}
 
 /* Weather and sound are available both at the start and during a walk. */
 .controls button[aria-pressed=true]{color:var(--gold);border-color:var(--gold);background:#282016b5}
