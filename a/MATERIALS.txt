@@ -1,0 +1,51 @@
+20-lecie międzywojenne Chorzów · Materiały elewacji i pokryć dachowych
+
+Źródło skanów i map materiałów — Poly Haven, CC0 1.0.
+https://polyhaven.com/license
+https://creativecommons.org/publicdomain/zero/1.0/
+
+2 — factory_brick, Rob Tuytel
+https://polyhaven.com/a/factory_brick
+3 — grey_plaster, Rob Tuytel
+https://polyhaven.com/a/grey_plaster
+oak — wood_table, Dimitrios Savva
+https://polyhaven.com/a/wood_table
+tile — clay_roof_tiles, Amal Kumar
+https://polyhaven.com/a/clay_roof_tiles
+wear — worn_cracked_plaster, Amal Kumar
+https://polyhaven.com/a/worn_cracked_plaster
+
+Diffuse to barwa w przestrzeni sRGB, nor_gl to wektory normalne OpenGL.
+Surface zawiera trzy kanały liniowe. R oznacza chropowatość,
+G wysokość, a B okluzję otoczenia. Mapy przekodowano do WebP.
+Warstwa wear modyfikuje zabarwienie. Nazwy plików służą orientacji
+w kodzie. Gatunków drewna i dokładnych barw nie ustalono.
+
+Wykorzystane również do nawierzchni i terenu
+https://polyhaven.com/a/concrete_pavement
+https://polyhaven.com/a/grass_ground
+https://polyhaven.com/a/cobblestone_floor_03
+
+Ultra
+CC0 1.0. Poly Haven. Tekstury w wyższej rozdzielczości z zestawów
+factory_brick, grey_plaster, clay_roof_tiles, concrete_pavement,
+cobblestone_floor_03, a także panorama do oświetlenia sceny
+https://polyhaven.com/a/venice_sunset
+Panorama jest używana do obliczeń oświetlenia i odbić.
+
+Głowa i dłonie w ultra-resident.glb pochodzą z modelu MakeHuman hm08.
+Copyright (C) 2020 Data Collection AB, Joel Palmius, Jonas Hauquier.
+Model bazowy opublikowano we wrześniu 2020 na licencji CC0 1.0.
+https://github.com/makehumancommunity/makehuman/blob/master/makehuman/data/3dobjs/base.obj
+Geometria została wydzielona, przeskalowana, pokolorowana i wyposażona
+w szkielet zgodny z animacjami spaceru.
+
+Huty, kopalnie, rzeźnia. Tekstury PBR pochodzą z Poly Haven (CC0).
+https://polyhaven.com/a/dark_brick_wall
+https://polyhaven.com/a/rusty_metal_05
+https://polyhaven.com/a/worn_corrugated_iron
+https://polyhaven.com/a/concrete_wall_006
+https://polyhaven.com/a/gravel_stones
+Zmieniono odcień cegieł i stali. Kanały Surface zawierają chropowatość,
+wysokość i okluzję. Tło hali millInterior.webp wygenerowano z użyciem AI.
+Nie jest to reprodukcja archiwalna.

@@ -1,0 +1,27 @@
+20-lecie międzywojenne Chorzów • Nagrania dźwiękowe
+Współczesne nagrania z OpenGameArt.org. Na potrzeby spaceru pliki zostały
+przekodowane do mono MP3 i wyrównano głośność. Fragmenty używane w pętli
+skrócono i połączono z przenikaniem. Każde opracowane nagranie jest dostępne
+na tej samej licencji co jego oryginał.
+
+Gregor Quendel • www.gregorquendel.com
+Free General Ambience Sounds
+https://opengameart.org/content/free-general-ambience-sounds
+CC BY-SA 4.0 • https://creativecommons.org/licenses/by-sa/4.0/
+market.mp3 • Crowd - Mall Ambience
+school.mp3 • Crowd - School Excursion
+stands.mp3 • Crowd - Cheering - Ambience and Cheering
+rain.mp3 • Rain - Dropping on Various Textures
+
+It's Eddie! • www.steamcommunity.com/id/itiseddie
+hammer.mp3 • Black Smith Sounds (blacksmith_2.wav)
+https://opengameart.org/content/black-smith-sounds
+CC BY 3.0 • https://creativecommons.org/licenses/by/3.0/
+
+bart • CC0 • https://creativecommons.org/publicdomain/zero/1.0/
+boiler.mp3 • Steam Boiler Sound Loop
+https://opengameart.org/content/steam-boiler-sound-loop
+whistle.mp3 • Steam Whistle
+https://opengameart.org/content/steam-whistle
+steam.mp3 • Steam Release Sounds (Marker #1)
+https://opengameart.org/content/steam-release-sounds
