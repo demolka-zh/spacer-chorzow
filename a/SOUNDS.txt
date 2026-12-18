@@ -43,3 +43,10 @@ CC0 • https://creativecommons.org/publicdomain/zero/1.0/
 pig1.mp3, pig2.mp3, pig3.mp3 • Secretlondon • Mudchute pig 1, 2, 3 • Londyn
 https://opengameart.org/content/farm-animals
 Wyrównano poziom, mono MP3 • CC BY-SA 3.0 • https://creativecommons.org/licenses/by-sa/3.0/
+
+ccovi • old tram interior • Freesound, 2 V 2024
+https://freesound.org/people/ccovi/sounds/734198/
+CC0 1.0 • https://creativecommons.org/publicdomain/zero/1.0/
+ride.mp3 • publiczna próbka HQ, fragment 3–47 s, filtr dolnego pasma,
+przenikanie 2 s, mono. Nagranie porównawcze, bez identyfikacji typu wagonu.
+Silnik, hamulce, gong, styki szyn i stukot kopyt są syntezowane w grze.

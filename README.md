@@ -1,1 +1,22 @@
-# spacer-chorzow
+# 20-lecie międzywojenne Chorzów
+
+[Rozpocznij spacer](https://demolka-zh.github.io/spacer-chorzow/)
+
+## Historia zmian
+
+Daty i godziny w UTC dotyczą utworzenia pliku `index.html` w paczce do publikacji. Wersja offline ma własny znacznik czasu.
+
+| Data i godzina UTC | Zmiany |
+| --- | --- |
+| 2026-12-18 11:49:18 | Panel Kolej (R), trzy dworce, stacja wąskotorowa w Maciejkowicach, 35 ruchomych składów oraz tory pasażerskie i towarowe. |
+| 2026-12-18 11:14:43 | Wsiadanie do tramwaju i wysiadanie na przystankach (E), dźwięki jazdy, rowery, wozy konne, niemieckie opisy i kontakt na stronie startowej. |
+| 2026-12-18 10:40:31 | Wnętrza rzeźni, plan pomieszczeń, pracownicy, zwierzęta i odgłosy pracy. |
+| 2026-12-18 10:10:18 | Schody, galeria hali targowej, restauracja i stoiska. |
+| 2026-12-18 09:35:44 | Fasady i wnętrze hali targowej, zabudowania rzeźni, obsługa i dźwięki. |
+| 2026-12-18 08:59:29 | Wagony Walker i Bremen, dziewięć linii i porównania ze zdjęciami. |
+| 2026-12-18 08:19:43 | Plac św. Jana, zagrody, pola oraz żniwa w Chorzowie Starym. |
+| 2026-12-18 07:30:51 | Chorzów Stary, Azoty, elektrownia i detale trzech szkół. |
+| 2026-12-17 20:34:25 | Fasady KKO, wieża poczty i dwa historyczne widoki skweru. |
+| 2026-12-17 19:25:55 | Huty, szyby, rzeźnia oraz wnętrze walcowni. |
+| 2026-12-17 18:45:50 | Tryb Ultra dla Wolności i Rynku, ładowanie zasobów na żądanie i wersja offline. |
+| 2026-12-17 17:28:08 | Lot nad miastem, wybór miejsca na mapie, wiatr, nowe zabytki i data wersji. |
