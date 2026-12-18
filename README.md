@@ -1,6 +1,6 @@
 # 20-lecie międzywojenne Chorzów
 
-[Rozpocznij spacer](https://demolka-zh.github.io/spacer-chorzow/?v=20261218182755)
+[Rozpocznij spacer](https://demolka-zh.github.io/spacer-chorzow/?v=20261218190906)
 
 ## Historia zmian
 
@@ -8,6 +8,7 @@ Daty i godziny w UTC dotyczą utworzenia pliku `index.html` w paczce do publikac
 
 | Data i godzina UTC | Zmiany |
 | --- | --- |
+| 2026-12-18 19:09:06 | Skorygowano ukształtowanie terenu pod 47 torami, nasyp i wiadukt w Hajdukach, przebieg ulic i tramwajów oraz położenie zabudowy m.in. na Cwajce i Pniokach. Przed wydaniem sprawdzane są kolizje budynków z jezdniami i torami w obu latach spaceru. |
 | 2026-12-18 18:27:55 | Dodano punkty 108–113. Odtworzono wejście na stadion Ruchu, 60 willi i drogi osiedla w 1939 r., ogródki działkowe z restauracją, Park Róż z dwoma stawami i pocztę w Hajdukach. Dodano porównanie lat, trzy zdjęcia, opisy PL i DE oraz dźwięki. |
 | 2026-12-18 17:49:06 | Dodano punkty 92–107 i archiwalne mapy. Rozbudowano kompleks AKS na Górze Redena, Dolinę Szwajcarską, szosę i linię 6 do Dębu, dwa kina z trzema filmami, lokale usługowe, Maciejkowice, Antoniów, Żabie Doły, pogranicze i bocznice przy Azotach. |
 | 2026-12-18 16:57:35 | Rozbudowano Chorzów II, Cwajkę i Pnioki oraz Hajduki, Klimzowiec i północ miasta. Dodano 26 miejsc, 11 wnętrz, zajezdnię, szpitale i koszary 75 pp, pięć porównań z widokami 3D, 12 zdjęć i plan z 1939 r. Uzupełniono wersję niemiecką i atlas. |
