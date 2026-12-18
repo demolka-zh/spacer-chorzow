@@ -1,6 +1,6 @@
 # 20-lecie międzywojenne Chorzów
 
-[Rozpocznij spacer](https://demolka-zh.github.io/spacer-chorzow/?v=20261218213213)
+[Rozpocznij spacer](https://demolka-zh.github.io/spacer-chorzow/?v=20261218222046)
 
 ## Historia zmian
 
@@ -8,6 +8,7 @@ Daty i godziny w UTC dotyczą utworzenia pliku `index.html` w paczce do publikac
 
 | Data i godzina UTC | Zmiany |
 | --- | --- |
+| 2026-12-18 22:20:46 | Naprawiono powrót z kart budynków na mapę po użyciu skrótów Chorzów Stary i Azoty. Zweryfikowano 195 ilustracji, poprawiono licznik materiałów archiwalnych i test wczytywania nagrań. |
 | 2026-12-18 21:32:13 | Wolności i okolice. Dodano plan Pharus, dwie pocztówki ze ŚBC, 18 kart z odsyłaczami, sklep Priebego przy nr 11 oraz plac Dworcowy 1. Poprawiono dworce Miasto, Hajduki i Stary, osie torów przy peronach oraz mijankę linii 9 i 12 przy Złotym Rogu. Uzupełniono atlas i testy. |
 | 2026-12-18 20:26:38 | Przebudowano cztery pierzeje Rynku i opisano 22 fasady. Dodano domy przy ratuszu, skrzydła przy Faski, detale Skarbofermu, ogród ze zdjęcia ŚBC i mijankę. Zaktualizowano mapę i widoki Ultra. Atlas zawiera porównanie ogrodu i odsyłacze do zdjęć każdej pierzei. |
 | 2026-12-18 19:43:24 | Przebudowano ratusz na Rynku według fotografii Biblioteki Narodowej. Dodano narożną wieżę, skrzydła, arkady i porównanie z fotografią. Połączono widoki z lat 1937–1939 w jedną scenę spaceru. |
