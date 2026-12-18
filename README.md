@@ -1,6 +1,6 @@
 # 20-lecie międzywojenne Chorzów
 
-[Rozpocznij spacer](https://demolka-zh.github.io/spacer-chorzow/?v=20261218142234)
+[Rozpocznij spacer](https://demolka-zh.github.io/spacer-chorzow/?v=20261218150117)
 
 ## Historia zmian
 
@@ -8,6 +8,7 @@ Daty i godziny w UTC dotyczą utworzenia pliku `index.html` w paczce do publikac
 
 | Data i godzina UTC | Zmiany |
 | --- | --- |
+| 2026-12-18 15:01:17 | Na podstawie zdjęć przebudowano maszynownie i sortownię Wyzwolenia, maszynownię Wojciecha, obiekty obu hut, dyrekcję Batorego i detale poczty. Dodano ruch wyciągu wsadu i dym zależny od wiatru. Zmieniono wygląd ludzi, grupy górników, konie, samochody i tramwaje. Dodano sześć ujęć w spacerze i trzy porównania z fotografiami. |
 | 2026-12-18 14:22:34 | Dodano ratusz Wielkich Hajduk, sześć kościołów, dziewięć fotografii i pięć ujęć przemysłu z lotu ptaka. Rozbudowano obie huty i tereny szybów o hale, estakady, składy i zbiornik z planu z 1939 r. Poprawiono materiały elewacji, wygląd postaci, samochodów, tramwajów, rowerów i zaprzęgów. Zaktualizowano mapę, niemiecki przewodnik i atlas. |
 | 2026-12-18 13:45:54 | Dodano zadanie GitHub Actions do publikowania najnowszego wydania z main na GitHub Pages. Sprawdza kompletność paczki, aktualizuje publiczną historię i weryfikuje stronę po wdrożeniu. Wysyłka wymaga jednorazowego skonfigurowania dostępu między repozytoriami. |
 | 2026-12-18 13:01:28 | Dodano gmach ZUS, domy urzędnicze przy Drzymały, klasztor szarytek, hotel i kamienice przy dworcu w Hajdukach oraz 10 cmentarzy z kaplicą św. Jadwigi. Poprawiono przebieg ulic, dodano 10 kart po polsku i niemiecku, 13 zdjęć, 11 porównań 3D i pięć stron atlasu. |
