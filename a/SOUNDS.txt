@@ -25,3 +25,17 @@ whistle.mp3 • Steam Whistle
 https://opengameart.org/content/steam-whistle
 steam.mp3 • Steam Release Sounds (Marker #1)
 https://opengameart.org/content/steam-release-sounds
+
+roof.mp3 • Deszcz na blaszanym dachu • Gregor Quendel
+Free General Ambience Sounds
+https://opengameart.org/content/free-general-ambience-sounds
+CC BY-SA 4.0 • https://creativecommons.org/licenses/by-sa/4.0/
+
+cow.mp3 • Secretlondon • Mudchute cow 1 • Londyn, kwiecień 2007
+https://commons.wikimedia.org/wiki/File:Mudchute_cow_1.ogg
+Fragment, mono MP3 • CC BY-SA 3.0 • https://creativecommons.org/licenses/by-sa/3.0/
+
+drop.mp3 • Vinrax • Coin Drop • https://opengameart.org/content/coin-drop
+door.mp3, chainmail1.mp3, bottle.mp3, wood-small.mp3, cloth-heavy.mp3
+artisticdude • RPG Sound Pack • https://opengameart.org/content/rpg-sound-pack
+CC0 • https://creativecommons.org/publicdomain/zero/1.0/
