@@ -36,6 +36,10 @@ https://commons.wikimedia.org/wiki/File:Mudchute_cow_1.ogg
 Fragment, mono MP3 • CC BY-SA 3.0 • https://creativecommons.org/licenses/by-sa/3.0/
 
 drop.mp3 • Vinrax • Coin Drop • https://opengameart.org/content/coin-drop
-door.mp3, chainmail1.mp3, bottle.mp3, wood-small.mp3, cloth-heavy.mp3
+ringing.mp3 (metal-ringing), door.mp3, chainmail1.mp3, bottle.mp3, wood-small.mp3, cloth-heavy.mp3
 artisticdude • RPG Sound Pack • https://opengameart.org/content/rpg-sound-pack
 CC0 • https://creativecommons.org/publicdomain/zero/1.0/
+
+pig1.mp3, pig2.mp3, pig3.mp3 • Secretlondon • Mudchute pig 1, 2, 3 • Londyn
+https://opengameart.org/content/farm-animals
+Wyrównano poziom, mono MP3 • CC BY-SA 3.0 • https://creativecommons.org/licenses/by-sa/3.0/
