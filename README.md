@@ -1,6 +1,6 @@
 # 20-lecie międzywojenne Chorzów
 
-[Rozpocznij spacer](https://demolka-zh.github.io/spacer-chorzow/?v=20261218165735)
+[Rozpocznij spacer](https://demolka-zh.github.io/spacer-chorzow/?v=20261218174906)
 
 ## Historia zmian
 
@@ -8,6 +8,7 @@ Daty i godziny w UTC dotyczą utworzenia pliku `index.html` w paczce do publikac
 
 | Data i godzina UTC | Zmiany |
 | --- | --- |
+| 2026-12-18 17:49:06 | Dodano punkty 92–107 i archiwalne mapy. Rozbudowano kompleks AKS na Górze Redena, Dolinę Szwajcarską, szosę i linię 6 do Dębu, dwa kina z trzema filmami, lokale usługowe, Maciejkowice, Antoniów, Żabie Doły, pogranicze i bocznice przy Azotach. |
 | 2026-12-18 16:57:35 | Rozbudowano Chorzów II, Cwajkę i Pnioki oraz Hajduki, Klimzowiec i północ miasta. Dodano 26 miejsc, 11 wnętrz, zajezdnię, szpitale i koszary 75 pp, pięć porównań z widokami 3D, 12 zdjęć i plan z 1939 r. Uzupełniono wersję niemiecką i atlas. |
 | 2026-12-18 15:01:17 | Na podstawie zdjęć przebudowano maszynownie i sortownię Wyzwolenia, maszynownię Wojciecha, obiekty obu hut, dyrekcję Batorego i detale poczty. Dodano ruch wyciągu wsadu i dym zależny od wiatru. Zmieniono wygląd ludzi, grupy górników, konie, samochody i tramwaje. Dodano sześć ujęć w spacerze i trzy porównania z fotografiami. |
 | 2026-12-18 14:22:34 | Dodano ratusz Wielkich Hajduk, sześć kościołów, dziewięć fotografii i pięć ujęć przemysłu z lotu ptaka. Rozbudowano obie huty i tereny szybów o hale, estakady, składy i zbiornik z planu z 1939 r. Poprawiono materiały elewacji, wygląd postaci, samochodów, tramwajów, rowerów i zaprzęgów. Zaktualizowano mapę, niemiecki przewodnik i atlas. |
