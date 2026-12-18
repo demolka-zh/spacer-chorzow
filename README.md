@@ -1,6 +1,6 @@
 # 20-lecie międzywojenne Chorzów
 
-[Rozpocznij spacer](https://demolka-zh.github.io/spacer-chorzow/?v=20261218194324)
+[Rozpocznij spacer](https://demolka-zh.github.io/spacer-chorzow/?v=20261218202638)
 
 ## Historia zmian
 
@@ -8,6 +8,7 @@ Daty i godziny w UTC dotyczą utworzenia pliku `index.html` w paczce do publikac
 
 | Data i godzina UTC | Zmiany |
 | --- | --- |
+| 2026-12-18 20:26:38 | Przebudowano cztery pierzeje Rynku i opisano 22 fasady. Dodano domy przy ratuszu, skrzydła przy Faski, detale Skarbofermu, ogród ze zdjęcia ŚBC i mijankę. Zaktualizowano mapę i widoki Ultra. Atlas zawiera porównanie ogrodu i odsyłacze do zdjęć każdej pierzei. |
 | 2026-12-18 19:43:24 | Przebudowano ratusz na Rynku według fotografii Biblioteki Narodowej. Dodano narożną wieżę, skrzydła, arkady i porównanie z fotografią. Połączono widoki z lat 1937–1939 w jedną scenę spaceru. |
 | 2026-12-18 19:09:06 | Skorygowano ukształtowanie terenu pod 47 torami, nasyp i wiadukt w Hajdukach, przebieg ulic i tramwajów oraz położenie zabudowy m.in. na Cwajce i Pniokach. Przed wydaniem sprawdzane są kolizje budynków z jezdniami i torami w obu latach spaceru. |
 | 2026-12-18 18:27:55 | Dodano punkty 108–113. Odtworzono wejście na stadion Ruchu, 60 willi i drogi osiedla w 1939 r., ogródki działkowe z restauracją, Park Róż z dwoma stawami i pocztę w Hajdukach. Dodano porównanie lat, trzy zdjęcia, opisy PL i DE oraz dźwięki. |
