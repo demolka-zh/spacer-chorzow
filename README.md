@@ -1,6 +1,6 @@
 # 20-lecie międzywojenne Chorzów
 
-[Rozpocznij spacer](https://demolka-zh.github.io/spacer-chorzow/?v=20261218130128)
+[Rozpocznij spacer](https://demolka-zh.github.io/spacer-chorzow/?v=20261218134554)
 
 ## Historia zmian
 
@@ -8,6 +8,7 @@ Daty i godziny w UTC dotyczą utworzenia pliku `index.html` w paczce do publikac
 
 | Data i godzina UTC | Zmiany |
 | --- | --- |
+| 2026-12-18 13:45:54 | Dodano zadanie GitHub Actions do publikowania najnowszego wydania z main na GitHub Pages. Sprawdza kompletność paczki, aktualizuje publiczną historię i weryfikuje stronę po wdrożeniu. Wysyłka wymaga jednorazowego skonfigurowania dostępu między repozytoriami. |
 | 2026-12-18 13:01:28 | Dodano gmach ZUS, domy urzędnicze przy Drzymały, klasztor szarytek, hotel i kamienice przy dworcu w Hajdukach oraz 10 cmentarzy z kaplicą św. Jadwigi. Poprawiono przebieg ulic, dodano 10 kart po polsku i niemiecku, 13 zdjęć, 11 porównań 3D i pięć stron atlasu. |
 | 2026-12-18 12:22:38 | Dodano 72 km ulic i dojść, wyszukiwarkę 249 nazw na mapie (M), cztery rodzaje nawierzchni, rozszerzony teren i historię wydań. Zmienione skrypty i style otrzymują nowe adresy. |
 | 2026-12-18 11:49:18 | Panel Kolej (R), trzy dworce, stacja wąskotorowa w Maciejkowicach, 35 ruchomych składów oraz tory pasażerskie i towarowe. |
