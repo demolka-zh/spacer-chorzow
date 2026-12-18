@@ -181,3 +181,37 @@ dialog.weather{width:min(448px,92vw)}
 .rail-list{display:grid;gap:6px}
 @media(max-width:730px){.station-photo{margin-bottom:12px}.station-photo img{height:167px}nav{gap:2.4vw}}
 @media(max-width:420px){header nav{gap:1.7vw}header .controls{gap:4px;margin-left:2.1vw}header .controls .round{width:30px;height:30px}}
+
+.mapSide,.streetPane:not([hidden]){display:flex;flex-direction:column;min-height:0;min-width:0}
+.mapSide{overflow:hidden}
+.mapTabs,.pavementKey{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}
+.mapTabs{border-bottom:var(--line);margin-bottom:8px}
+.mapTabs button{padding:10px 2px;font-size:13px;color:#c8bfad}
+.mapTabs button[aria-pressed=true]{color:var(--gold);box-shadow:inset 0 -2px var(--gold)}
+.streetPane input{flex:none;width:100%;padding:10px 12px;font:inherit;font-size:14px;border-radius:5px;border:1px solid #eac38469;background:#171610;color:#fffaeb}
+.streetPane input:focus{outline:2px solid var(--gold);outline-offset:-2px}
+.pavementKey{gap:5px;font-size:12px;margin:10px 0;color:#e2dac8}
+.pavementKey i{display:inline-block;height:9px;width:14px;border:1px solid #ffffff70;margin-right:5px}
+.streetInfo{color:#ded7c7;font-size:13px;line-height:1.4;padding:9px 10px;background:#ffffff0a;overflow:auto;flex-shrink:0;max-height:43%}
+.streetInfo b{color:#ffecbf}
+.streetInfo small{display:block;font-size:12px;margin-top:3px}
+.streetInfo button{background:#423629;color:var(--gold);border-radius:5px;padding:8px;margin:8px 6px 0 0}
+.streetInfo button:first-of-type{background:var(--gold);color:#2b241b;font-weight:700}
+.streetResults{overflow:auto;flex:1;min-height:55px;overscroll-behavior:contain}
+.streetResults button{display:block;width:100%;text-align:left;border-bottom:var(--line);padding:10px 12px;font-size:14px}
+.streetResults button:is(:hover,[aria-pressed=true]){background:#41372a;color:var(--gold)}
+@media(max-width:730px){
+ .mapSide{margin-top:7px}
+ .streetPane:not([hidden]){max-height:none}
+ .streetResults{flex:auto;max-height:24dvh}
+ .streetInfo{max-height:none}
+ .streetPane input{font-size:16px}
+}
+
+.surfaceView .bar [data-act=mapJump]{display:none}
+@media(max-width:730px){
+ .surfaceView .bar>:not([data-act=resetMap],[data-act=mapCenter],[data-act=mapNorth]){display:none}
+ .surfaceView .mapHint{display:none}
+ .surfaceView .mapwrap{height:34dvh}
+ .surfaceView .bar{margin-bottom:10px}
+}

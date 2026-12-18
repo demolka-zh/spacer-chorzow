@@ -1,6 +1,6 @@
 # 20-lecie międzywojenne Chorzów
 
-[Rozpocznij spacer](https://demolka-zh.github.io/spacer-chorzow/)
+[Rozpocznij spacer](https://demolka-zh.github.io/spacer-chorzow/?v=20261218122238)
 
 ## Historia zmian
 
@@ -8,6 +8,7 @@ Daty i godziny w UTC dotyczą utworzenia pliku `index.html` w paczce do publikac
 
 | Data i godzina UTC | Zmiany |
 | --- | --- |
+| 2026-12-18 12:22:38 | Dodano 72 km ulic i dojść, wyszukiwarkę 249 nazw na mapie (M), cztery rodzaje nawierzchni, rozszerzony teren i historię wydań. Zmienione skrypty i style otrzymują nowe adresy. |
 | 2026-12-18 11:49:18 | Panel Kolej (R), trzy dworce, stacja wąskotorowa w Maciejkowicach, 35 ruchomych składów oraz tory pasażerskie i towarowe. |
 | 2026-12-18 11:14:43 | Wsiadanie do tramwaju i wysiadanie na przystankach (E), dźwięki jazdy, rowery, wozy konne, niemieckie opisy i kontakt na stronie startowej. |
 | 2026-12-18 10:40:31 | Wnętrza rzeźni, plan pomieszczeń, pracownicy, zwierzęta i odgłosy pracy. |
