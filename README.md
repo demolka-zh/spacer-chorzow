@@ -1,6 +1,6 @@
 # 20-lecie międzywojenne Chorzów
 
-[Rozpocznij spacer](https://demolka-zh.github.io/spacer-chorzow/?v=20261219130903)
+[Rozpocznij spacer](https://demolka-zh.github.io/spacer-chorzow/?v=20261219140305)
 
 ## Historia zmian
 
@@ -8,6 +8,7 @@ Daty i godziny w UTC dotyczą utworzenia pliku `index.html` w paczce do publikac
 
 | Data i godzina UTC | Zmiany |
 | --- | --- |
+| 2026-12-19 14:03:05 | Przy siedmiu szkołach dodano uczniów i nauczycieli, dziewięć ujęć Ultra oraz galerię dziewięciu modeli 3D. Odtworzono stroje, tornistry, wspólną lekturę, sprawdzanie dziennika i zabawę w kole. Podpisy po polsku i niemiecku odróżniają zdjęcia z Chorzowa od materiałów porównawczych i inscenizacji. |
 | 2026-12-19 13:09:03 | W Ultra górnicy, hutnicy i przechodnie mają nowe stroje, fryzury i ruchy dłoni. Dodano 16 fikcyjnych twarzy dorosłych, galerię ośmiu modeli ze zdjęciami oraz pięć ujęć na Wolności, Rynku, przy szybie Prezydent i w dwóch walcowniach. |
 | 2026-12-19 12:44:39 | Uzupełniono atlas o koncert „My, Pierwsza Brygada” i zbliżenia nowych modeli żołnierzy 75 pp na stronie 133. Poprawiono skład opisu koszar na stronie 92. |
 | 2026-12-19 11:27:52 | Otwarto Miejski Dom Ludowy przy Sienkiewicza 3 (punkt 118). Dodano foyer, widownię z 1100 miejscami, dwa balkony z lożami i scenę o powierzchni 300 m². Można wejść z ulicy, chodzić po schodach i porównać salę ze zdjęciem ChCK. Rozkład miejsc, foyer i wystrój są przybliżone. |
