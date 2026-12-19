@@ -40,6 +40,10 @@ https://github.com/makehumancommunity/makehuman/blob/master/makehuman/data/3dobj
 Geometria została wydzielona, przeskalowana, pokolorowana i wyposażona
 w szkielet zgodny z animacjami spaceru.
 
+Tekstura mieszkancy.webp zawiera 16 fikcyjnych twarzy wygenerowanych
+za pomocą AI na potrzeby modeli. Postacie, kolory i gesty są interpretacją.
+Zdjęcia archiwalne w galerii pokazują stroje i układ grup.
+
 Huty, kopalnie, rzeźnia. Tekstury PBR pochodzą z Poly Haven (CC0).
 https://polyhaven.com/a/dark_brick_wall
 https://polyhaven.com/a/rusty_metal_05
