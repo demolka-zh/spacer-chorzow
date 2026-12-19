@@ -50,3 +50,11 @@ CC0 1.0 • https://creativecommons.org/publicdomain/zero/1.0/
 ride.mp3 • publiczna próbka HQ, fragment 3–47 s, filtr dolnego pasma,
 przenikanie 2 s, mono. Nagranie porównawcze, bez identyfikacji typu wagonu.
 Silnik, hamulce, gong, styki szyn i stukot kopyt są syntezowane w grze.
+
+brygada.mp3 • My, Pierwsza Brygada • współczesne opracowanie instrumentalne do spaceru
+Melodia marsza nr 10 zwanego Kieleckim. Zwrotka i refren bez tekstu.
+https://www.spiewnikniepodleglosci.pl/wp-content/uploads/2020/12/pierwsza-brygada-nuty.pdf
+https://bibliotekapiosenki.pl/strona/pliki/files/teksty_i_nuty/059_my_pierwsza_brygada_n.pdf
+Aranżacja i wykonanie syntetyczne według tools/brygada.py • 108 BPM
+FluidSynth i TimGM6mb (Tim Brechbill) • stereo 44,1 kHz • MP3 160 kb/s
+Koncert na dziedzińcu jest inscenizacją. Nie znamy nagrania tej sesji orkiestry 75 pp.
