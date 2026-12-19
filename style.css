@@ -215,3 +215,5 @@ dialog.weather{width:min(448px,92vw)}
  .surfaceView .mapwrap{height:34dvh}
  .surfaceView .bar{margin-bottom:10px}
 }
+.compare.aligned.auditorium{width:min(100%,62.36vh);height:auto;aspect-ratio:340/398}
+.compare.aligned.auditorium img:last-child{object-fit:cover;object-position:50% 25%}
