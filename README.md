@@ -1,6 +1,6 @@
 # 20-lecie międzywojenne Chorzów
 
-[Rozpocznij spacer](https://demolka-zh.github.io/spacer-chorzow/?v=20261219083308)
+[Rozpocznij spacer](https://demolka-zh.github.io/spacer-chorzow/?v=20261219091341)
 
 ## Historia zmian
 
@@ -8,6 +8,7 @@ Daty i godziny w UTC dotyczą utworzenia pliku `index.html` w paczce do publikac
 
 | Data i godzina UTC | Zmiany |
 | --- | --- |
+| 2026-12-19 09:13:41 | Koszary 75 PP z przechodnią bramą i orkiestrą, Miejski Dom Ludowy, zabudowa 3 Maja i Ligoty Górniczej (Truchana). Klinkier jako hipoteza, pięć materiałów porównawczych i domyślny tryb Ultra. |
 | 2026-12-19 08:33:08 | Synagoga, gimnazjum Odrowążów, obie wille hutnicze, pierzeja Dąbrowskiego, szpital miejski i narożniki Floty. Dodano 10 zdjęć, 11 porównań, sceny uliczne oraz detale domów według obrysów. |
 | 2026-12-19 07:16:40 | Remiza przy Bytomskiej 19 z wieżą wodną, trzema wozami i zbiórką strażaków. 161 kadrów porównawczych, sceny uliczne i piłkarskie. Korekta 3 Maja, Kalidego i Cichej, wariant boiska treningowego oraz łuki tramwajowe i kolejowe. |
 | 2026-12-19 06:23:35 | Odtworzono plac Matejki z fontanną Kalidego, kamienicami i pięcioma wlotami ulic oraz skrzyżowanie Hajduckiej i Dąbrowskiego z drukarnią Leopolda Nowaka. Dodano dwa miejsca, sześć ilustracji, cztery porównania 3D i odgłosy fontanny oraz prasy. |
