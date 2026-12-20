@@ -217,3 +217,23 @@ dialog.weather{width:min(448px,92vw)}
 }
 .compare.aligned.auditorium{width:min(100%,62.36vh);height:auto;aspect-ratio:340/398}
 .compare.aligned.auditorium img:last-child{object-fit:cover;object-position:50% 25%}
+/* Katowicka 168 · navigation and the two linked plans */
+.in-bunker #flight{display:none}
+@media(pointer:coarse),(max-width:710px){#hud.in-bunker #stream{top:88px;max-width:23vw;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}}
+@media(max-height:490px){#hud.in-bunker #stream{top:66px}}
+#bunkerControls:not([hidden]){display:flex;gap:6px;position:absolute;top:96px;left:50%;transform:translateX(-50%);z-index:4;pointer-events:auto}
+#bunkerControls button{border:var(--line);white-space:nowrap;padding:10px 15px;border-radius:8px;min-height:43px;font-size:14px}
+#bunkerControls button:not(.gold){background:#191913e8;color:#fee4b0}
+.bunker-plans{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin:18px 0 22px}
+.bunker-plans section{background:#181711;padding:16px;border-radius:12px;border:var(--line)}
+.bunker-plans h3{font:normal 21px Georgia;color:#f2d293;margin:0 0 13px}
+.bunker-plans svg{background:#ede1be;display:block;width:100%;height:min(43vh,370px);min-height:300px;border-radius:6px}
+.bunker-plans g[data-act]{cursor:pointer}
+.bunker-plans g[data-act]:hover circle{fill:#006d77}
+.bunker-plans section div{display:grid;grid-template-columns:1fr 1fr;gap:5px;margin-top:12px}
+.bunker-plans button{display:flex;gap:6px;align-items:center;padding:7px 4px;text-align:left;font-size:14px}
+.bunker-plans button b{border-radius:50%;width:24px;line-height:24px;flex:none;text-align:center;background:#eed19a;color:#382914}
+.bunker-plans button:hover{color:var(--gold)}
+@media(max-width:860px){.bunker-plans{grid-template-columns:1fr}.bunker-plans section{padding:10px}.bunker-plans button{font-size:12px;padding:8px 0;overflow-wrap:anywhere}}
+@media(pointer:coarse),(max-width:710px){#bunkerControls:not([hidden]){top:137px;gap:4px}#bunkerControls button{font-size:12px;padding:9px}}
+@media(max-height:490px){#bunkerControls:not([hidden]){top:108px}#bunkerControls button{min-height:35px}}
