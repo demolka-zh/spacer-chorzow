@@ -1,6 +1,6 @@
 # 20-lecie międzywojenne Chorzów
 
-[Rozpocznij spacer](https://demolka-zh.github.io/spacer-chorzow/?v=20261220212142)
+[Rozpocznij spacer](https://demolka-zh.github.io/spacer-chorzow/?v=20261220220028)
 
 ## Historia zmian
 
@@ -8,6 +8,7 @@ Daty i godziny w UTC dotyczą utworzenia pliku `index.html` w paczce do publikac
 
 | Data i godzina UTC | Zmiany |
 | --- | --- |
+| 2026-12-20 22:00:28 | Otwarto 12 kolejnych wnętrz na szlaku fortyfikacji, w tym dwupoziomowy sztab na Górze Redena ze schodami oraz schron nr 1 w Maciejkowicach z dwiema armatami Bofors i 14-osobową załogą. Interaktywne plany obejmują łącznie 117 widoków w 13 obiektach. Ul. Strzelców Bytomskich prowadzi do wjazdu do koszar 75 pp i wznosi się ku centrum przez Wandy do Truchana. |
 | 2026-12-20 21:21:42 | Schron nr 5 przy Katowickiej ma dwie dostępne kondygnacje, półkopułę, 15 widoków na planie, uzbrojenie, załogę i dźwięki. Poprawiono wysokości przy koszarach i schronie, dodano przekroje terenu, 7,44 km Rawy z dziewięcioma przeprawami i poprawiono bryły kamienic w Hajdukach. |
 | 2026-12-20 18:13:59 | Dodano szlak 13 obiektów OW „Śląsk” i przejście na szosie do Bytomia. Odtworzono umocnienia, nasypy, załogi, oba urzędy celne i tor do granicy. Dodano 16 ilustracji, 11 porównań z fotografiami oraz galerię mundurów i uzbrojenia 3D. |
 | 2026-12-20 16:27:38 | Przyspieszono start przez miniatury i ładowanie materiałów w tle. Dodano sektory miasta, tekstury KTX2, adaptacyjne renderowanie Ultra, profile Ultra Mobile i Ultra+ oraz odzyskiwanie obrazu WebGL. Zachowano spacer offline. |

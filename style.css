@@ -237,3 +237,4 @@ dialog.weather{width:min(448px,92vw)}
 @media(max-width:860px){.bunker-plans{grid-template-columns:1fr}.bunker-plans section{padding:10px}.bunker-plans button{font-size:12px;padding:8px 0;overflow-wrap:anywhere}}
 @media(pointer:coarse),(max-width:710px){#bunkerControls:not([hidden]){top:137px;gap:4px}#bunkerControls button{font-size:12px;padding:9px}}
 @media(max-height:490px){#bunkerControls:not([hidden]){top:108px}#bunkerControls button{min-height:35px}}
+.bunker-plans.single{grid-template-columns:minmax(0,610px);justify-content:center}
