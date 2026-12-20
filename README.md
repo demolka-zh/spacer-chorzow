@@ -1,6 +1,6 @@
 # 20-lecie międzywojenne Chorzów
 
-[Rozpocznij spacer](https://demolka-zh.github.io/spacer-chorzow/?v=20261220162738)
+[Rozpocznij spacer](https://demolka-zh.github.io/spacer-chorzow/?v=20261220181359)
 
 ## Historia zmian
 
@@ -8,6 +8,7 @@ Daty i godziny w UTC dotyczą utworzenia pliku `index.html` w paczce do publikac
 
 | Data i godzina UTC | Zmiany |
 | --- | --- |
+| 2026-12-20 18:13:59 | Dodano szlak 13 obiektów OW „Śląsk” i przejście na szosie do Bytomia. Odtworzono umocnienia, nasypy, załogi, oba urzędy celne i tor do granicy. Dodano 16 ilustracji, 11 porównań z fotografiami oraz galerię mundurów i uzbrojenia 3D. |
 | 2026-12-20 16:27:38 | Przyspieszono start przez miniatury i ładowanie materiałów w tle. Dodano sektory miasta, tekstury KTX2, adaptacyjne renderowanie Ultra, profile Ultra Mobile i Ultra+ oraz odzyskiwanie obrazu WebGL. Zachowano spacer offline. |
 | 2026-12-19 14:03:05 | Przy siedmiu szkołach dodano uczniów i nauczycieli, dziewięć ujęć Ultra oraz galerię dziewięciu modeli 3D. Odtworzono stroje, tornistry, wspólną lekturę, sprawdzanie dziennika i zabawę w kole. Podpisy po polsku i niemiecku odróżniają zdjęcia z Chorzowa od materiałów porównawczych i inscenizacji. |
 | 2026-12-19 13:09:03 | W Ultra górnicy, hutnicy i przechodnie mają nowe stroje, fryzury i ruchy dłoni. Dodano 16 fikcyjnych twarzy dorosłych, galerię ośmiu modeli ze zdjęciami oraz pięć ujęć na Wolności, Rynku, przy szybie Prezydent i w dwóch walcowniach. |
