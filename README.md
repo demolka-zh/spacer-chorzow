@@ -1,6 +1,6 @@
 # 20-lecie międzywojenne Chorzów
 
-[Rozpocznij spacer](https://demolka-zh.github.io/spacer-chorzow/?v=20261221065116)
+[Rozpocznij spacer](https://demolka-zh.github.io/spacer-chorzow/?v=20261221101510)
 
 ## Historia zmian
 
@@ -8,6 +8,7 @@ Daty i godziny w UTC dotyczą utworzenia pliku `index.html` w paczce do publikac
 
 | Data i godzina UTC | Zmiany |
 | --- | --- |
+| 2026-12-21 10:15:10 | Rozszerzono mapę o Piaśniki i Lipiny. Dodano 30 ulic i dojść, 7 miejsc, 10 zdjęć, pałac z parkiem, szpital, kościół św. Augustyna, ratusz, plac Słowiański, walcownię Silesia i kopalnię Matylda Zachód. Przedłużono trasy 4 i 13, siatkę wysokości i obszar spaceru o 2,25 km na zachód. |
 | 2026-12-21 06:51:16 | Dodano dom przy Dąbrowskiego 43 (dzisiejszą szkołę muzyczną), trzy wille przy skrzyżowaniu z Hajducką i dom własny Kocha przy Powstańców 32. Przebudowano kamienicę przy 3 Maja 12 i zróżnicowano bryły 60 domów osiedla Ruch. Mapa, polskie i niemieckie karty oraz atlas zawierają nowe widoki i źródła. |
 | 2026-12-20 22:00:28 | Otwarto 12 kolejnych wnętrz na szlaku fortyfikacji, w tym dwupoziomowy sztab na Górze Redena ze schodami oraz schron nr 1 w Maciejkowicach z dwiema armatami Bofors i 14-osobową załogą. Interaktywne plany obejmują łącznie 117 widoków w 13 obiektach. Ul. Strzelców Bytomskich prowadzi do wjazdu do koszar 75 pp i wznosi się ku centrum przez Wandy do Truchana. |
 | 2026-12-20 21:21:42 | Schron nr 5 przy Katowickiej ma dwie dostępne kondygnacje, półkopułę, 15 widoków na planie, uzbrojenie, załogę i dźwięki. Poprawiono wysokości przy koszarach i schronie, dodano przekroje terenu, 7,44 km Rawy z dziewięcioma przeprawami i poprawiono bryły kamienic w Hajdukach. |
