@@ -29,9 +29,15 @@ https://polyhaven.com/a/cobblestone_floor_03
 Ultra
 CC0 1.0. Poly Haven. Tekstury w wyższej rozdzielczości z zestawów
 factory_brick, grey_plaster, clay_roof_tiles, concrete_pavement,
-cobblestone_floor_03, a także panorama do oświetlenia sceny
-https://polyhaven.com/a/venice_sunset
-Panorama jest używana do obliczeń oświetlenia i odbić.
+cobblestone_floor_03, a także dwa nieba do oświetlenia sceny i odbić
+sky.webp — kloofendal_48d_partly_cloudy_puresky
+https://polyhaven.com/a/kloofendal_48d_partly_cloudy_puresky
+ultra-overcast.hdr — overcast_soil_puresky
+https://polyhaven.com/a/overcast_soil_puresky
+
+spray.webp. Pęd z liśćmi wygenerowany za pomocą AI w projekcie
+Poschiavo 1926 oraz kora bark_brown_02 z Poly Haven, CC0.
+https://polyhaven.com/a/bark_brown_02
 
 Głowa i dłonie w ultra-resident.glb pochodzą z modelu MakeHuman hm08.
 Copyright (C) 2020 Data Collection AB, Joel Palmius, Jonas Hauquier.
