@@ -238,3 +238,33 @@ dialog.weather{width:min(448px,92vw)}
 @media(pointer:coarse),(max-width:710px){#bunkerControls:not([hidden]){top:137px;gap:4px}#bunkerControls button{font-size:12px;padding:9px}}
 @media(max-height:490px){#bunkerControls:not([hidden]){top:108px}#bunkerControls button{min-height:35px}}
 .bunker-plans.single{grid-template-columns:minmax(0,610px);justify-content:center}
+/* Minimap · below the header on the left, clear of the stick and the cards. */
+#minimap:not([hidden]){--map:172px;position:absolute;z-index:2;top:calc(4vh + 66px);left:var(--p);width:calc(var(--map) + 10px);padding:5px;display:block;text-align:left;background:#181811e3;border:var(--line);border-radius:12px;backdrop-filter:blur(10px)}
+#minimap:hover{border-color:var(--gold)}
+#minimap span{display:block;position:relative;width:var(--map);height:var(--map);border-radius:8px;overflow:hidden}
+#minimap canvas{display:block;width:100%;height:100%}
+#minimap i{position:absolute;top:4px;right:4px;width:18px;border-radius:50%;background:#fbf0d4d9;color:#382717;font:700 11px/18px M,sans-serif;text-align:center}
+#minimap strong{display:block;padding:7px 5px 0;color:#fff9ea;font-size:15px;line-height:1.25;overflow-wrap:anywhere}
+#minimap small{display:block;padding:1px 5px 4px;color:var(--gold);font-size:11px;font-weight:500;line-height:1.35}
+#minimap small:empty{padding-top:0}
+#minimap:not([hidden])~#stream{left:calc(var(--p) + 194px)}
+@media(pointer:coarse),(max-width:710px),(max-height:510px){
+ #minimap:not([hidden]){--map:112px;top:85px;padding:4px;width:calc(var(--map) + 8px)}
+ #minimap strong{font-size:13px;padding:5px 3px 0}
+ #minimap small{font-size:10px;padding:1px 3px 2px}
+ #minimap:not([hidden])~#stream{left:calc(var(--p) + 130px);top:127px}
+ #minimap:not([hidden])~#stadiumJump{left:auto;right:var(--p);transform:none;max-width:calc(100vw - 2*var(--p) - 130px);white-space:normal}
+}
+/* The tram panel takes the full width of a phone. */
+@media(max-width:900px){#boarding:not([hidden])~#minimap{top:172px}#boarding:not([hidden])~#minimap~#stream{top:214px}}
+@media(max-height:510px){
+ #minimap:not([hidden]){--map:92px;top:62px}
+ #boarding:not([hidden])~#minimap{top:62px}
+ #minimap:not([hidden])~#stream{top:66px;left:calc(var(--p) + 110px)}
+}
+@media(max-width:710px){
+ #boarding:not([hidden])~#stadiumJump{top:172px}
+ #boarding:not([hidden])~#minimap~#stream{top:226px}
+}
+@media(max-width:350px){#minimap:not([hidden]){--map:88px}#minimap:not([hidden])~#stream{display:none}}
+@media(max-height:620px){#minimap strong{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}#minimap small{display:none}}

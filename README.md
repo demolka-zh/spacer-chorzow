@@ -1,6 +1,6 @@
 # 20-lecie międzywojenne Chorzów
 
-[Rozpocznij spacer](https://demolka-zh.github.io/spacer-chorzow/?v=20261224152830)
+[Rozpocznij spacer](https://demolka-zh.github.io/spacer-chorzow/?v=20261226100245)
 
 ## Historia zmian
 
@@ -8,6 +8,7 @@ Daty i godziny w UTC dotyczą utworzenia pliku `index.html` w paczce do publikac
 
 | Data i godzina UTC | Zmiany |
 | --- | --- |
+| 2026-12-26 10:02:45 | Połączono nowych mieszkańców, minimapę z nazwą ulicy oraz nowe konie i zwierzęta w rzeźni w jedną wersję spaceru. |
 | 2026-12-24 15:28:30 | Odtworzono zakłady chemiczne Hajduki według zdjęcia z 1939 r., dodano targowisko, 179 kamienic w Hajdukach według mapy z 1929 r., chłodnie i dymy Huty Piłsudski oraz sześć zdjęć archiwalnych |
 | 2026-12-21 10:15:10 | Rozszerzono mapę o Piaśniki i Lipiny. Dodano 30 ulic i dojść, 7 miejsc, 10 zdjęć, pałac z parkiem, szpital, kościół św. Augustyna, ratusz, plac Słowiański, walcownię Silesia i kopalnię Matylda Zachód. Przedłużono trasy 4 i 13, siatkę wysokości i obszar spaceru o 2,25 km na zachód. |
 | 2026-12-21 06:51:16 | Dodano dom przy Dąbrowskiego 43 (dzisiejszą szkołę muzyczną), trzy wille przy skrzyżowaniu z Hajducką i dom własny Kocha przy Powstańców 32. Przebudowano kamienicę przy 3 Maja 12 i zróżnicowano bryły 60 domów osiedla Ruch. Mapa, polskie i niemieckie karty oraz atlas zawierają nowe widoki i źródła. |
